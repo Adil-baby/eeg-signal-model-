@@ -1,0 +1,74 @@
+{
+  "_comment": "Example pattern file for custom class detection from filenames",
+  "_usage": "Use with: python scripts/prepare_dataset.py --data-dir data --pattern-file scripts/example_patterns.json",
+  
+  "digit": [
+    "digit",
+    "dig",
+    "num",
+    "number",
+    "0", "1", "2", "3", "4", "5", "6", "7", "8", "9"
+  ],
+  
+  "char": [
+    "char",
+    "character",
+    "letter",
+    "abc",
+    "alphabet"
+  ],
+  
+  "image": [
+    "image",
+    "img",
+    "picture",
+    "pic",
+    "visual"
+  ],
+  
+  "happy": [
+    "happy",
+    "joy",
+    "positive",
+    "smile"
+  ],
+  
+  "sad": [
+    "sad",
+    "sorrow",
+    "negative",
+    "depressed"
+  ],
+  
+  "neutral": [
+    "neutral",
+    "calm",
+    "rest",
+    "baseline"
+  ],
+  
+  "class0": [
+    "class0",
+    "class_0",
+    "category0",
+    "cat0",
+    "type0"
+  ],
+  
+  "class1": [
+    "class1",
+    "class_1",
+    "category1",
+    "cat1",
+    "type1"
+  ],
+  
+  "class2": [
+    "class2",
+    "class_2",
+    "category2",
+    "cat2",
+    "type2"
+  ]
+}
+

@@ -1,0 +1,9 @@
+torch>=1.12.0
+torchvision
+numpy
+pandas
+mne
+scikit-learn
+tqdm
+matplotlib
+scipy
